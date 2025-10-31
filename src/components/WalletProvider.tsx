@@ -1,0 +1,1 @@
+// The provider needs to share the wallet state between components via context.
